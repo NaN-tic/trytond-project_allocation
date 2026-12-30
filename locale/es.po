@@ -25,3 +25,15 @@ msgstr "Asignación"
 msgctxt "view:project.work:"
 msgid "Allocations"
 msgstr "Asignaciones"
+
+msgctxt "field:project.allocation,company:"
+msgid "Company"
+msgstr "Empresa"
+
+msgctxt "model:ir.rule.group,name:rule_group_project_allocation"
+msgid "User in company"
+msgstr "Usuario de la empresa"
+
+msgctxt "model:project.allocation,string:"
+msgid "Project Allocation"
+msgstr "Asignación"
